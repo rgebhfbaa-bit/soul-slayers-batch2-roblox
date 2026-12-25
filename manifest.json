@@ -27,8 +27,8 @@
       "name": "Yhwach — Soul King Form",
       "category": "Bosses",
       "priority": 1,
-      "body_triangles": 2308,
-      "weapon_triangles": 172,
+      "body_triangles": 3680,
+      "weapon_triangles": 300,
       "materials": 4,
       "actions": [
         "Yhwach_SoulKingForm_Idle",
@@ -51,7 +51,7 @@
         "textures_dir": "Textures/Bosses/Yhwach_SoulKingForm/"
       },
       "qc_passed_blender": true,
-      "total_with_weapon": 2480,
+      "total_with_weapon": 3980,
       "style": "Roblox R6 Stylized"
     },
     {
